@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mental Health Readmission within 28 Days (South Australia)</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&display=swap" rel="stylesheet">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+
+  <h1>Mental Health Readmission within 28 Days (South Australia)</h1>
+  <h2 class="subtitle">Highlighting Child & Adolescent high returns, Short Stay increasing, Older Persons improving</h2>
+
+  <div id="controls-wrapper" style="text-align:center; margin-bottom:15px;">
+    <button id="toggle-all" style="margin-bottom:10px; padding:6px 14px; border-radius:8px; border:1px solid #3498db; background:white; color:#3498db; cursor:pointer;">Select/Deselect All</button>
+  </div>
+
+  <div id="controls">
+    <label><input type="checkbox" value="All Acute" checked>All Acute</label>
+    <label><input type="checkbox" value="General Adult" checked>General Adult</label>
+    <label><input type="checkbox" value="Specialist" checked>Specialist</label>
+    <label><input type="checkbox" value="Short Stay" checked>Short Stay</label>
+    <label><input type="checkbox" value="All Adult" checked>All Adult</label>
+    <label><input type="checkbox" value="Older Persons" checked>Older Persons</label>
+    <label><input type="checkbox" value="Child & Adolescent" checked>Child & Adolescent</label>
+    <label><input type="checkbox" value="Forensic" checked>Forensic</label>
+  </div>
+
+  <div class="chart-container">
+    <svg width="1000" height="500"></svg>
+  </div>
+
+  <p class="story-text">
+    The Child & Adolescent acute ward consistently shows high readmissions, peaking at 25% in 2015, which indicates a continuing challenge for younger patients.  
+    Short Stay wards have slowly increased readmission rates from 14% in 2015 to 18% in 2017, suggesting gradual deterioration in patient outcomes.  
+    Older Persons wards show a slight decline from 8% in 2015 to 5% in 2017, highlighting improvements in care and follow-up for elderly patients.  
+  </p>
+
+  <div class="context-section">
+    <h2>Dataset Context & Ward Definitions</h2>
+    <p><strong>Mental Health 28-Day Readmission Rate:</strong> Percentage of patients discharged from a ward who are readmitted within 28 days. Indicates quality of care and effectiveness of follow-up support.</p>
+
+    <table>
+        <tr>
+            <th>Ward</th>
+            <th>Description / Purpose</th>
+        </tr>
+        <tr><td>All Acute Wards Combined</td><td>Aggregates data from all adult and specialist acute mental health wards.</td></tr>
+        <tr><td>General Acute Adult</td><td>Standard acute wards for adult patients experiencing short-term psychiatric crises or episodes.</td></tr>
+        <tr><td>Specialist Acute</td><td>Wards for patients requiring specialised interventions or complex mental health treatment.</td></tr>
+        <tr><td>Short Stay</td><td>Wards for brief admissions (often under a week) for crisis intervention or rapid stabilisation.</td></tr>
+        <tr><td>All Adult Acute Wards Combined</td><td>Aggregates all adult acute wards (General + Specialist + Short Stay) to show overall adult readmission rates.</td></tr>
+        <tr><td>General Acute Older Persons</td><td>Wards for older adults (65+) with psychiatric crises, including dementia-related behavioural issues.</td></tr>
+        <tr><td>Child & Adolescent Acute</td><td>Wards for children and adolescents experiencing severe psychiatric issues or behavioural crises.</td></tr>
+        <tr><td>Forensic Acute</td><td>Wards for patients with legal involvement or higher risk to themselves/others.</td></tr>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
